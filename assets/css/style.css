@@ -1,0 +1,227 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background: radial-gradient(circle at top, #1a1a1a, #000);
+  color:white;
+  padding-top:90px;
+}
+
+/* NAVBAR */
+.navbar{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:black;
+  padding:18px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:1000;
+}
+
+.logo{
+  color:gold;
+  font-size:26px;
+  font-weight:600;
+}
+
+.nav-links a{
+  color:white;
+  margin-left:20px;
+  text-decoration:none;
+}
+
+.nav-links a:hover{
+  color:gold;
+}
+
+/* SECTION */
+.section{
+  padding:80px 8%;
+  text-align:center;
+}
+
+.section-title{
+  color:gold;
+  font-size:36px;
+}
+
+.section-subtitle{
+  color:#ccc;
+  margin-bottom:40px;
+}
+
+/* CARDS */
+.cards{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:#111;
+  border-radius:18px;
+  padding:15px;
+  width:260px;
+  box-shadow:0 0 25px rgba(255,215,0,0.15);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 0 40px rgba(255,215,0,0.35);
+}
+
+.card img{
+  width:100%;
+  height:260px;
+  object-fit:cover;
+  border-radius:14px;
+}
+
+.card h3{
+  margin-top:12px;
+  color:gold;
+}
+.section {
+  padding: 60px 80px;
+}
+
+.section h2 {
+  color: gold;
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 36px;
+}
+
+.card-row {
+  display: flex;
+  gap: 30px;
+  overflow-x: auto;
+  padding-bottom: 20px;
+  scroll-behavior: smooth;
+}
+
+.card-row::-webkit-scrollbar {
+  height: 8px;
+}
+.card-row::-webkit-scrollbar-thumb {
+  background: gold;
+  border-radius: 10px;
+}
+
+.card {
+  min-width: 260px;
+  background: #111;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255,215,0,0.25);
+  text-align: center;
+  padding: 15px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.card h3 {
+  color: gold;
+  margin: 15px 0 5px;
+}
+
+.card p {
+  color: #ccc;
+  font-size: 14px;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: black;
+  background: gold;
+  padding: 8px 18px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+/* SECTION */
+.section {
+  padding: 60px 50px;
+}
+
+/* SCROLL CONTAINER */
+.scroll-container {
+  display: flex;
+  gap: 25px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 20px;
+}
+
+/* scrollbar */
+.scroll-container::-webkit-scrollbar {
+  height: 8px;
+}
+.scroll-container::-webkit-scrollbar-thumb {
+  background: gold;
+  border-radius: 10px;
+}
+
+/* CARD */
+.card {
+  min-width: 260px;   /* VERY IMPORTANT */
+  background: #111;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255,215,0,0.3);
+  text-align: center;
+  padding: 15px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+/* IMAGE */
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* TEXT */
+.card h3 {
+  color: gold;
+  margin: 15px 0 5px;
+}
+
+.card p {
+  color: #ccc;
+  font-size: 14px;
+}
+
+/* BUTTON */
+.card a {
+  display: block;
+  margin-top: 10px;
+  background: gold;
+  color: black;
+  padding: 8px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}

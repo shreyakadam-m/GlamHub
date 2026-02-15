@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GlamHub – Beauty & Fashion Planner</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#0b0b0b;
+  color:#eee;
+  padding-top:90px;
+}
+
+/* NAVBAR */
+header{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(0,0,0,.9);
+  backdrop-filter:blur(10px);
+  padding:18px 70px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:1000;
+}
+.logo{
+  font-family:'Playfair Display';
+  font-size:28px;
+  color:#d4af37;
+}
+.navbar a{
+  margin-left:22px;
+  color:#eee;
+  text-decoration:none;
+  font-size:15px;
+  position:relative;
+}
+.navbar a::after{
+  content:'';
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:0;
+  height:2px;
+  background:#d4af37;
+  transition:.3s;
+}
+.navbar a:hover::after{width:100%;}
+
+/* HERO */
+.hero{
+  min-height:calc(100vh - 90px);
+  background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.85)),
+    url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') center/cover no-repeat;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.hero-content{
+  max-width:1100px;
+  text-align:center;
+  padding:0 20px;
+}
+.hero h1{
+  font-family:'Playfair Display';
+  font-size:64px;
+  color:#d4af37;
+  margin-bottom:20px;
+}
+.hero p{
+  color:#ddd;
+  font-size:18px;
+}
+
+/* SECTIONS */
+.section{
+  padding:120px 80px;
+  text-align:center;
+  scroll-margin-top:100px;
+}
+.section h2{
+  font-family:'Playfair Display';
+  font-size:36px;
+  color:#d4af37;
+  margin-bottom:50px;
+}
+.section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.section-title {
+  color: #d4af37;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  color: #aaa;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #111;
+  width: 260px;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 0 25px rgba(212,175,55,0.15);
+  color: #fff;
+}
+
+.card h3 {
+  color: #d4af37;
+  margin-bottom: 10px;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: #777;
+}
+
+/* CARDS */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:35px;
+}
+.card{
+  background:rgba(255,255,255,.05);
+  border-radius:20px;
+  padding:35px;
+  transition:.4s;
+}
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 25px 50px rgba(212,175,55,.35);
+}
+.card h3{color:#fff;margin-bottom:10px;}
+.card p{color:#bbb;font-size:14px;}
+
+/* FORM */
+form{
+  max-width:420px;
+  margin:0 auto;
+}
+form input,form select,form button{
+  width:100%;
+  padding:14px;
+  margin:12px 0;
+  border:none;
+  border-radius:12px;
+}
+form button{
+  background:#d4af37;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* TOAST */
+#toast{
+  position:fixed;
+  bottom:30px;
+  right:30px;
+  background:#1e1e1e;
+  color:white;
+  padding:16px 24px;
+  border-radius:12px;
+  box-shadow:0 10px 30px rgba(0,0,0,.6);
+  display:none;
+  z-index:9999;
+}
+.toast-show{
+  display:block;
+  animation:slideIn .4s ease, fadeOut .4s ease 3s forwards;
+}
+@keyframes slideIn{
+  from{transform:translateX(100px);opacity:0;}
+  to{transform:translateX(0);opacity:1;}
+}
+@keyframes fadeOut{
+  to{opacity:0;}
+}
+
+/* FOOTER */
+footer{
+  background:#000;
+  padding:25px;
+  text-align:center;
+  color:#888;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">GlamHub</div>
+  <nav class="navbar">
+    <a href="#">Home</a>
+    <a href="#skincare">Skincare</a>
+    <a href="#outfits">Outfits</a>
+    <a href="#boutique">Boutique</a>
+    <a href="login.php">Login</a>
+    <a href="#salon">Salon</a>
+    <a href="#styles">Styles</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Your All-In-One Beauty & Fashion Planner</h1>
+    <p>Luxury Skincare • Fashion • Hairstyles • Salon Booking</p>
+  </div>
+</section>
+
+<section class="section">
+<h2>Explore GlamHub</h2>
+<div class="cards">
+  <div class="card" id="skincare">
+    <h3>Personalized Skincare</h3>
+    <p>Luxury skincare routines crafted for your skin.</p>
+  </div>
+  <div class="card" id="outfits">
+    <h3>Outfit Planning</h3>
+    <p>Curated fashion looks for every occasion.</p>
+  </div>
+  <div class="card" id="boutique">
+    <h3>Boutique Browsing</h3>
+    <p>Discover premium fashion collections.</p>
+  </div>
+</div>
+</section>
+
+<section id="salon" class="section">
+<h2>Salon Appointment</h2>
+<p style="color:#d4af37;">* Login required to book salon appointment</p>
+
+<form action="salon_booking.php" method="POST">
+  <input name="name" placeholder="Your Name" required>
+  <input type="email" name="email" placeholder="Email" required>
+
+  <select name="service" required>
+    <option value="">Select Service</option>
+    <option>Haircut</option>
+    <option>Facial</option>
+    <option>Manicure</option>
+    <option>Pedicure</option>
+  </select>
+
+  <input type="date" name="booking_date" required>
+  <button type="submit">Book Appointment</button>
+</form>
+</section>
+
+<section id="styles" class="section">
+<h2>Luxury Styles</h2>
+<div class="cards">
+  <div class="card"><h3>Celebrity Glam</h3><p>Red carpet inspired looks.</p></div>
+  <div class="card"><h3>Minimal Luxe</h3><p>Elegant everyday fashion.</p></div>
+  <div class="card"><h3>Night Party</h3><p>Bold evening glamour.</p></div>
+</div>
+</section>
+
+<div id="toast">🎉 Salon Appointment Booked Successfully!</div>
+
+<footer>
+© 2025 GlamHub | Luxury Beauty & Fashion Planner
+</footer>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+if(params.get("booking") === "success"){
+  document.getElementById("toast").classList.add("toast-show");
+}
+</script>
+
+</body>
+</html>
